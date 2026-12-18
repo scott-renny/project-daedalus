@@ -137,3 +137,7 @@ flowchart LR
 ```
 
 Source retries and the separate error workflow remain operational concerns. This is the implemented daily-intelligence path; future AI classification, the Command Center and cross-platform engineering integrations are not shown as deployed.
+
+## December 18 future platform boundary
+
+The documented n8n architecture remains in operational use until deliberate, validated retirement; the previous backup implementation details are historical and current recovery acceptance is not established. The [AUTO-01 assessment](https://github.com/scott-renny/darkstar-labs/blob/main/docs/automation-platform.md) recommends Kestra Core OSS with private authenticated access, PostgreSQL/persistent storage, Git-versioned greenfield workflows and independently validated recovery. Build only required workflows; keep Ansible/Hermes as specialized execution tooling, Wazuh as authoritative monitoring and the future AI SOC/BISHOP relationship advisory-only. No n8n retirement, new platform rollout, successor repository or migration has been approved or implemented by this documentation change.
