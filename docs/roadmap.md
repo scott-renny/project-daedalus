@@ -133,3 +133,6 @@ This roadmap is intentionally capability-driven. A module is marked complete onl
 - [ ] CI/tests/review gate changes
 - [ ] Daedalus records outcome and evidence
 
+## Conditional AI-assisted SOC integration (2026-12-17)
+
+See the [DARKSTAR-LABS integration plan](https://github.com/scott-renny/darkstar-labs/blob/main/docs/ai-assisted-soc.md). Existing intelligence ingestion and alert/test workflows are not a live SOC pipeline; preserve completed modules. Start with deterministic local Python and manual case notes, not a second intelligence or SIEM platform. n8n Community is source-available under the Sustainable Use License, [not OSI open source](https://github.com/n8n-io/n8n-docs/blob/main/docs/n8n-community-license/README.md); any new DARKSTAR infrastructure SOC workflow using it requires explicit GRC exception and exit plan. No exception granted, migration, workflow installation or AUTO-01 deployment claimed. If scripting is insufficient, assess one FOSS orchestration alternative rather than parallel stacks. Human approval for any consequential action; no model access to mutation credentials.
