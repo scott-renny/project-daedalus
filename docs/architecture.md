@@ -1,5 +1,8 @@
 # Project Daedalus Architecture
 
+> **Retired December 18, 2026.** This is historical engineering evidence, not an active development plan. Kestra Core OSS is selected for DARKSTAR-AUTO-01; lab definitions and validation belong to [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs). Physical n8n decommissioning is unverified.
+
+
 ## Mission
 
 Daedalus provides an automation and intelligence layer around existing technical projects and personal development workflows. It connects sources, transforms information, maintains structured records, and produces useful outputs without replacing purpose-built operational systems.
@@ -28,7 +31,7 @@ Daedalus provides an automation and intelligence layer around existing technical
 
 Those systems may expose data or controlled interfaces to Daedalus later.
 
-## Current n8n Deployment Baseline
+## Historical n8n Deployment Baseline
 
 The initial Daedalus orchestration engine is a self-hosted n8n deployment running as a Docker Compose workload on the existing COC server.
 
