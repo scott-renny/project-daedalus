@@ -1,6 +1,9 @@
 # ADR-0001: Define Daedalus as an Orchestration and Intelligence Platform
 
-- **Status:** Accepted
+> **Retired December 18, 2026.** This is historical engineering evidence, not an active development plan. Kestra Core OSS is selected for DARKSTAR-AUTO-01; lab definitions and validation belong to [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs). Physical n8n decommissioning is unverified.
+
+
+- **Status:** Historically accepted; superseded by retirement on 2026-12-18
 - **Date:** 2026-08-15
 
 ## Context
