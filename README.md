@@ -3,7 +3,7 @@
 # Project Daedalus
 ### Automation · Intelligence · Lifecycle Management
 
-![status: active development](https://img.shields.io/badge/status-active%20development-d97706?style=flat-square)
+![status: retirement planned](https://img.shields.io/badge/status-retirement%20planned-d97706?style=flat-square)
 ![orchestration: n8n](https://img.shields.io/badge/orchestration-n8n-22d3ee?style=flat-square)
 
 [Architecture](docs/architecture.md) · [License](LICENSE)
@@ -17,7 +17,7 @@
 > Personal Automation & Intelligence Engineering Platform
 
 
-**Project status:** 🟡 Active Development  
+**Project status:** 🟡 Legacy service still in use; controlled retirement planned  
 **Platform foundation (DAE-001):** 🟢 Complete  
 **Module 01 (DAE-002):** 🟢 Cybersecurity Intelligence Pipeline complete  
 **Module 03 (DAE-003):** 🟢 Certification Lifecycle Manager complete  
@@ -145,4 +145,4 @@ No license has been selected yet. Until one is added, normal copyright restricti
 
 ## December 18 automation direction
 
-The current n8n service and completed workflows remain in use until deliberately retired. Their historical completion and evidence are retained. A separate [AUTO-01 assessment](https://github.com/scott-renny/darkstar-labs/blob/main/docs/automation-platform.md) recommends Kestra Core OSS for newly designed automation workflows after DARKSTAR commissioning. Existing n8n is source-available, not OSI FOSS; no new infrastructure SOC use or exception approved. Greenfield work does not require reproducing every previous workflow, but preserve useful records, verify recovery and operational dependencies before service retirement. The decision whether to retire this repository and create a successor remains deferred. No migration, retirement, Kestra installation or AI SOC implementation is claimed. BISHOP is in owner-led development and has no repository or deployed integration; the planned AI SOC advisory reporting boundary is documented in [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs/blob/main/docs/ai-assisted-soc.md).
+The existing n8n service remains in use until deliberately retired. The owner reports automations are not fully functioning; historical milestone completion is retained, not current reliability evidence. A separate [AUTO-01 assessment](https://github.com/scott-renny/darkstar-labs/blob/main/docs/automation-platform.md) recommends Kestra Core OSS for newly designed automation workflows after DARKSTAR commissioning. Existing n8n is source-available, not OSI FOSS; no new infrastructure SOC use or exception approved. Greenfield work does not require reproducing every previous workflow, but preserve useful records, verify recovery and operational dependencies before service retirement. DARKSTAR-AUTO-01 is now established as the private successor repository for greenfield Kestra workflows. The owner intends to retire n8n and archive this repository after needed data, workflow dispositions, dependent services and recovery are verified. Hardware has not been acquired and Kestra is not deployed. No migration, retirement, Kestra installation or AI SOC implementation is claimed. BISHOP is in owner-led development and has no repository or deployed integration; the planned AI SOC advisory reporting boundary is documented in [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs/blob/main/docs/ai-assisted-soc.md).
