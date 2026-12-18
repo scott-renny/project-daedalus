@@ -1,5 +1,8 @@
 # Project Daedalus Roadmap
 
+> **Retired December 18, 2026.** This is historical engineering evidence, not an active development plan. Kestra Core OSS is selected for DARKSTAR-AUTO-01; lab definitions and validation belong to [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs). Physical n8n decommissioning is unverified.
+
+
 This roadmap is intentionally capability-driven. A module is marked complete only after it works, is tested, and is documented.
 
 ## Phase 0 — Foundation
@@ -133,10 +136,6 @@ This roadmap is intentionally capability-driven. A module is marked complete onl
 - [ ] CI/tests/review gate changes
 - [ ] Daedalus records outcome and evidence
 
-## Conditional AI-assisted SOC integration (2026-12-17)
+## Retirement disposition
 
-See the [DARKSTAR-LABS integration plan](https://github.com/scott-renny/darkstar-labs/blob/main/docs/ai-assisted-soc.md). Existing intelligence ingestion and alert/test workflows are not a live SOC pipeline; preserve completed modules. Start with deterministic local Python and manual case notes, not a second intelligence or SIEM platform. n8n Community is source-available under the Sustainable Use License, [not OSI open source](https://github.com/n8n-io/n8n-docs/blob/main/docs/n8n-community-license/README.md); any new DARKSTAR infrastructure SOC workflow using it requires explicit GRC exception and exit plan. No exception granted, migration, workflow installation or AUTO-01 deployment claimed. The December 18 [AUTO-01 assessment](https://github.com/scott-renny/darkstar-labs/blob/main/docs/automation-platform.md) recommends Kestra Core OSS after commissioning rather than parallel stacks. Human approval for any consequential action; no model access to mutation credentials.
-
-## December 18 greenfield planning
-
-n8n remains in use until retirement; preserve existing modules, their records, needed data and recoverability. Prior planned capability phases remain historical planning material, not a mandate to build in n8n. Reassess by operational value for Kestra's greenfield work. First verify exact release/license, resource limits, private access, approval/denial, interrupted execution, idempotence and backup/restore. The owner created private DARKSTAR-AUTO-01 as successor and intends controlled n8n retirement. Existing workflows are not fully functioning according to the owner; preserve evidence/data and verify independent recovery and remaining dependencies before stopping service. No new runtime deployment or lab count; archive Daedalus only when retirement is accepted.
+Unfinished phases above are superseded, not active work. Preserve historical records and required data. Follow the [controlled retirement plan](https://github.com/scott-renny/darkstar-auto-01/blob/main/docs/n8n-retirement.md) before physical shutdown.
