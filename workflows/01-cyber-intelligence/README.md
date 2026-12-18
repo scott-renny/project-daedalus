@@ -1,6 +1,8 @@
 # DAE-002-01 — Cyber Intelligence Daily
 
-**Status:** Complete  
+> **Retired December 18, 2026.** This is historical engineering evidence, not an active development plan. [DARKSTAR-AUTO-01](https://github.com/scott-renny/darkstar-auto-01) owns the planned Kestra Core OSS successor; lab definitions and validation belong to [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs). Historical completion is not proof of current reliability. [Controlled n8n retirement](https://github.com/scott-renny/darkstar-auto-01/blob/main/docs/n8n-retirement.md) remains a gated live-system procedure; physical decommissioning is unverified.
+
+**Status:** Historically complete; no current execution claimed  
 **Platform:** n8n  
 **Schedule:** Daily at 07:00 America/Toronto
 
@@ -32,7 +34,7 @@ This workflow collects recent cybersecurity intelligence, normalizes each source
 11. Gmail SMTP delivery
 12. Companion error-workflow notification
 
-## Import and Configuration
+## Historical Import and Configuration (not a reactivation instruction)
 
 1. Import `DAE-002-01-cyber-intelligence-daily.sanitized.json` into n8n.
 2. Create or select an SMTP credential for the final email node.

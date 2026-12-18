@@ -1,20 +1,22 @@
 # Workflows
 
+> **Retired December 18, 2026.** This is historical engineering evidence, not an active development plan. [DARKSTAR-AUTO-01](https://github.com/scott-renny/darkstar-auto-01) owns the planned Kestra Core OSS successor; lab definitions and validation belong to [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs). Historical completion is not proof of current reliability. [Controlled n8n retirement](https://github.com/scott-renny/darkstar-auto-01/blob/main/docs/n8n-retirement.md) remains a gated live-system procedure; physical decommissioning is unverified.
+
 Sanitized n8n workflow exports and module-specific documentation live here.
 
 ## Modules
 
-- [01 — Cyber Intelligence](01-cyber-intelligence/) — complete
-- `02-portfolio-evidence/` — planned
-- [03 — Certification Lifecycle](03-certification-lifecycle/) — complete
-- `04-adaptive-learning/` — planned
-- `05-career-intelligence/` — planned
-- `06-documentation-adr/` — planned
-- `07-engineering-reporter/` — planned
-- `08-reliability-lab/` — planned
-- `09-digital-twin/` — planned
-- `10-gitops-recovery/` — planned
-- `11-command-center/` — planned
+- [01 — Cyber Intelligence](01-cyber-intelligence/) — historically complete
+- `02-portfolio-evidence/` — historical plan (superseded)
+- [03 — Certification Lifecycle](03-certification-lifecycle/) — historically complete
+- `04-adaptive-learning/` — historical plan (superseded)
+- `05-career-intelligence/` — historical plan (superseded)
+- `06-documentation-adr/` — historical plan (superseded)
+- `07-engineering-reporter/` — historical plan (superseded)
+- `08-reliability-lab/` — historical plan (superseded)
+- `09-digital-twin/` — historical plan (superseded)
+- `10-gitops-recovery/` — historical plan (superseded)
+- `11-command-center/` — historical plan (superseded)
 
 ## Publication Rule
 

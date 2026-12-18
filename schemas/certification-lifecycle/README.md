@@ -1,7 +1,9 @@
 # Certification Lifecycle Data Model
 
+> **Retired December 18, 2026.** This is historical engineering evidence, not an active development plan. [DARKSTAR-AUTO-01](https://github.com/scott-renny/darkstar-auto-01) owns the planned Kestra Core OSS successor; lab definitions and validation belong to [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs). Historical completion is not proof of current reliability. [Controlled n8n retirement](https://github.com/scott-renny/darkstar-auto-01/blob/main/docs/n8n-retirement.md) remains a gated live-system procedure; physical decommissioning is unverified.
+
 **Work item:** DAE-003  
-**Status:** Complete and implemented
+**Status:** Historically complete and implemented; no current execution claimed
 
 This directory defines the storage-independent contract for the Certification Lifecycle Manager. Operational storage can change without changing what each record means.
 

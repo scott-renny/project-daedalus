@@ -10,18 +10,18 @@
 
 </div>
 
-[Design Principles](#design-principles) · [Modules](#modules) · [High-Level Architecture](#high-level-architecture) · [Relationship to Other Systems](#relationship-to-other-systems) · [Repository Layout](#repository-layout) · [Current Milestone](#current-milestone)
+[Design Principles](#design-principles) · [Modules](#modules) · [High-Level Architecture](#high-level-architecture) · [Relationship to Other Systems](#relationship-to-other-systems) · [Repository Layout](#repository-layout) · [Historical Milestones](#historical-milestones)
 
 ---
 
 > Personal Automation & Intelligence Engineering Platform
 
 
-**Project status:** Retired effective December 18, 2026; physical shutdown unverified  
+**Project status:** Retired effective December 18, 2026; physical shutdown unverified; [DARKSTAR-AUTO-01](https://github.com/scott-renny/darkstar-auto-01) owns successor orchestration  
 **Platform foundation (DAE-001):** 🟢 Complete  
 **Module 01 (DAE-002):** 🟢 Cybersecurity Intelligence Pipeline complete  
 **Module 03 (DAE-003):** 🟢 Certification Lifecycle Manager complete  
-**Primary orchestration:** n8n  
+**Historical orchestration:** n8n  
 **Repository:** Public portfolio and engineering documentation
 
 Project Daedalus is a self-hosted automation and intelligence engineering platform designed to turn disconnected information, learning, engineering activity, and career evidence into useful automated systems.
@@ -114,7 +114,7 @@ project-daedalus/
 
 Workflow exports will only be committed after review for credentials, tokens, internal addresses, personal information, and other sensitive values.
 
-## Current Milestone
+## Historical Milestones
 
 ### DAE-001 — Secure n8n Platform Foundation — 🟢 Complete
 
@@ -145,6 +145,6 @@ Original repository material is licensed under [MIT](LICENSE). n8n itself is sou
 
 ## Retirement and successor
 
-> **Retired December 18, 2026.** This is historical engineering evidence, not an active development plan. Kestra Core OSS is selected for DARKSTAR-AUTO-01; lab definitions and validation belong to [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs). Physical n8n decommissioning is unverified.
+> **Retired December 18, 2026.** This is historical engineering evidence, not an active development plan. [DARKSTAR-AUTO-01](https://github.com/scott-renny/darkstar-auto-01) owns the planned Kestra Core OSS successor; lab definitions and validation belong to [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs). Historical completion is not proof of current reliability. [Controlled n8n retirement](https://github.com/scott-renny/darkstar-auto-01/blob/main/docs/n8n-retirement.md) remains a gated live-system procedure; physical decommissioning is unverified.
 
 Preserve DAE-001–003 milestones and required data; historical completion is not evidence of current reliability. No further Daedalus development or new n8n workflows. Selective modernization belongs to DARKSTAR-AUTO-01 after commissioning; no deployment or migration is claimed. BISHOP is owner-developed; no deployed integration is assumed. Preserve the repository; no archival or deletion action is implied.
