@@ -142,3 +142,7 @@ Daedalus is intended to demonstrate practical experience with workflow orchestra
 ## License
 
 No license has been selected yet. Until one is added, normal copyright restrictions apply.
+
+## December 18 automation direction
+
+The current n8n service and completed workflows remain in use until deliberately retired. Their historical completion and evidence are retained. A separate [AUTO-01 assessment](https://github.com/scott-renny/darkstar-labs/blob/main/docs/automation-platform.md) recommends Kestra Core OSS for newly designed automation workflows after DARKSTAR commissioning. Existing n8n is source-available, not OSI FOSS; no new infrastructure SOC use or exception approved. Greenfield work does not require reproducing every previous workflow, but preserve useful records, verify recovery and operational dependencies before service retirement. The decision whether to retire this repository and create a successor remains deferred. No migration, retirement, Kestra installation or AI SOC implementation is claimed. BISHOP is in owner-led development and has no repository or deployed integration; the planned AI SOC advisory reporting boundary is documented in [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs/blob/main/docs/ai-assisted-soc.md).
