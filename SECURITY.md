@@ -1,5 +1,8 @@
 # Security Policy
 
+> **Retired December 18, 2026.** This is historical engineering evidence, not an active development plan. Kestra Core OSS is selected for DARKSTAR-AUTO-01; lab definitions and validation belong to [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs). Physical n8n decommissioning is unverified.
+
+
 Project Daedalus is a public portfolio repository for a self-hosted automation platform. Public documentation and sanitized workflow definitions must never expose operational secrets or sensitive personal/infrastructure information.
 
 ## Never Commit
